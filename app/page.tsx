@@ -1,10 +1,10 @@
 import React from 'react'
-import { Button } from '@/components/ui/button'
+import Header from '../components/Header';
 
 const page = () => {
   return (
-    <div className='flex justify-center items-center h-screen'>
-      <Button>click</Button>
+    <div className='flex min-h-screen home-wrapper'>
+     <Header/>
     </div>
   )
 }
